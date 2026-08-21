@@ -1,5 +1,5 @@
 name: Simple Concurrency Suggest
-description: Suggest adding concurrency: on PR/deploy workflows that lack it.
+description: "Suggest adding concurrency: on PR/deploy workflows that lack it."
 author: Dmytro Paduchak
 branding:
   icon: zap
