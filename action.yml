@@ -1,0 +1,18 @@
+name: Simple Concurrency Suggest
+description: Suggest adding concurrency: on PR/deploy workflows that lack it.
+author: Dmytro Paduchak
+branding:
+  icon: zap
+  color: orange
+inputs:
+  github-token:
+    description: Token to read PR/repo data and post sticky comments.
+    required: false
+    default: ${{ github.token }}
+  fail-on:
+    description: "none = report only; medium or high = fail when findings match."
+    required: false
+    default: none
+runs:
+  using: node20
+  main: dist/index.js
